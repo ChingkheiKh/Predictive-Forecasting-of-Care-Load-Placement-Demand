@@ -1,0 +1,13 @@
+Target,Model,MAE,RMSE,MAPE (%),Forecast Accuracy (%),Stability Index,MAE_1d,MAE_7d,MAE_14d,MAE_30d
+hhs_care_load,Naive Persistence,5.81,6.73,0.25,99.75,1.0,4.0,4.71,5.14,5.53
+hhs_care_load,Moving Average (7d),16.92,18.52,0.73,99.27,0.691,31.86,11.73,15.4,16.65
+hhs_care_load,Exponential Smoothing,371.55,426.13,15.75,84.25,0.0,15.28,48.85,72.24,128.18
+hhs_care_load,SARIMA,118.42,152.83,4.97,95.03,0.706,7.07,26.67,25.75,22.56
+hhs_care_load,Random Forest,7.93,9.41,0.34,99.66,0.745,2.96,4.06,5.22,6.45
+hhs_care_load,Gradient Boosting,6.22,7.87,0.27,99.73,0.841,6.87,5.54,6.73,5.98
+hhs_discharges,Naive Persistence,2.98,4.02,34.6,65.4,0.996,5.0,3.0,3.0,2.73
+hhs_discharges,Moving Average (7d),3.3,3.96,43.77,56.23,0.584,4.57,3.67,3.68,3.14
+hhs_discharges,Exponential Smoothing,6.87,7.94,70.28,29.72,0.754,3.11,4.76,5.63,4.44
+hhs_discharges,SARIMA,5.27,6.36,52.16,47.84,0.796,5.05,4.72,5.14,3.81
+hhs_discharges,Random Forest,2.61,3.16,35.57,64.43,0.758,3.46,2.46,2.81,2.51
+hhs_discharges,Gradient Boosting,3.21,3.75,45.95,54.05,0.722,3.18,2.46,2.89,2.75

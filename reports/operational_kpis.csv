@@ -1,0 +1,9 @@
+KPI,Value
+Best Care Load Model,Naive Persistence
+Care Load Forecast Accuracy (%),99.75%
+Best Discharge Model,Random Forest
+Discharge Forecast Accuracy (%),64.43%
+Surge Lead Time (Days),6 days
+Critical Capacity Threshold (90th Pct),"9,771 children"
+30-Day Capacity Breach Probability,0.0%
+Care Load Stability Index,1.0
